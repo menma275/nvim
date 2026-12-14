@@ -1,11 +1,15 @@
 return {
-  -- {
-  --   "telescope.nvim",
-  --   dependencies = {
-  --     "nvim-telescope/telescope-file-browser.nvim",
-  --   },
-  -- },
   {
-    "nvim-tree/nvim-web-devicons",
+    "nvim-neo-tree/neo-tree.nvim",
+    opts = {
+      filesystem = {
+        filtered_items = {
+          visible = true,
+          show_hidden_count = true,
+          hide_dotfiles = false,
+          hide_gitignored = true,
+        },
+      },
+    },
   },
 }
